@@ -3,21 +3,5 @@
   "framework": null,
   "installCommand": "npm run instalar",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist",
-  "rewrites": [
-    { "source": "/api/:path*", "destination": "https://conecta-peru.onrender.com/api/:path*" },
-    { "source": "/sunarp", "destination": "/sunarp/index.html" },
-    { "source": "/farmacia", "destination": "/farmacia/index.html" }
-  ],
-  "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "X-Frame-Options", "value": "DENY" },
-      { "key": "Referrer-Policy", "value": "same-origin" },
-      { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
-    ] },
-    { "source": "/api/:path*", "headers": [
-      { "key": "Cache-Control", "value": "private, no-store" }
-    ] }
-  ]
+  "outputDirectory": "dist"
 }
