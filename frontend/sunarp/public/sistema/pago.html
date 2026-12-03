@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Joel Carlos Quispe Clemente" name="author"/>
+<title>Pagar vigencia de poder — SUNARP Perú</title>
+<link href="/assets/bootstrap/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/pago.css" rel="stylesheet"/>
+<link href="css/formularios.css" rel="stylesheet"/>
+
+<link href="/sistema/css/redisenio.css" rel="stylesheet"/>
+</head>
+<body class="sunarp-redisenado sunarp-clasico">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera"><div class="barra-academica"><span>Portal de servicios registrales</span><span>Proyecto académico · No oficial</span></div>
+<div aria-hidden="true" class="cabecera__franja">
+</div>
+<div class="cabecera__contenido">
+<a class="cabecera__marca" href="/sunarp/">
+<span aria-hidden="true" class="cabecera__sello">RP</span>
+<span class="cabecera__texto">
+<strong>SUNARP</strong>
+<small>Registros Públicos del Perú</small>
+</span>
+</a>
+<nav aria-label="Navegación principal" class="nav-principal">
+<ul>
+<li>
+<a href="/sunarp/">Inicio</a>
+</li>
+<li>
+<a data-roles="cliente" href="registro.html">Nueva solicitud</a>
+</li>
+<li>
+<a data-roles="cliente" href="consulta.html">Mis solicitudes</a>
+</li>
+<li>
+<a data-roles="cliente" href="pago.html">Pagar</a>
+</li>
+<li>
+<a data-roles="administrador empleado" href="panel.html">Gestión</a>
+</li>
+<li>
+<a data-roles="administrador cajero" href="caja.html">Caja</a>
+</li>
+<li><a href="/">Portal global</a></li></ul>
+</nav>
+</div>
+</header>
+<main class="modulo-caso24" id="contenido">
+<div class="barra-sesion">
+<span id="usuario-activo">
+</span>
+<button class="secundario" id="cerrar-sesion" type="button">Cerrar sesión</button>
+</div>
+<p class="rotulo">VIGENCIA DE PODER</p>
+<h1>Pagar vigencia de poder</h1>
+<p class="estado-pasarela estado-pasarela--inactivo" id="estado-pasarela" role="status">Comprobando disponibilidad del pago de prueba…</p>
+<section aria-labelledby="t-resumen" class="tarjeta">
+<h2 id="t-resumen">Resumen</h2>
+<label for="registro">Solicitud a pagar</label>
+<select class="form-select" id="registro" name="registro">
+</select>
+<p id="resumen-paginas">
+</p>
+<p>
+          Total a pagar:
+          <strong id="resumen-monto">—</strong>
+</p>
+</section>
+<fieldset class="tarjeta">
+<legend>
+          Método de pago
+        </legend>
+<label>
+<input checked="" name="metodo" type="radio" value="tarjeta"/>
+          Tarjeta de débito o crédito
+         (simulación)</label>
+<label>
+<input name="metodo" type="radio" value="billetera"/>
+          Billetera electrónica
+         (simulación)</label>
+</fieldset>
+<form autocomplete="off" class="tarjeta" hidden="" id="form-tarjeta" novalidate="">
+<label for="numero">Número de tarjeta</label>
+<input aria-describedby="marca-detectada error-numero" autocomplete="off" class="form-control" id="numero" inputmode="numeric" maxlength="23" readonly="" value="•••• •••• •••• 1111"/>
+<span id="marca-detectada">Datos ficticios predefinidos. No se solicitan datos reales.</span>
+<div aria-hidden="true" class="vista-tarjeta" id="vista-tarjeta">
+<span id="vista-marca">VISA · SIMULACIÓN</span>
+<strong id="vista-numero">•••• •••• •••• 1111</strong>
+<span id="vista-titular">CLIENTE DE PRUEBA</span>
+<span id="vista-vencimiento">12/29</span>
+</div>
+<span class="error" id="error-numero">
+</span>
+<label for="vencimiento">Vencimiento (MM/AA)</label>
+<input aria-describedby="error-vencimiento" autocomplete="off" class="form-control" id="vencimiento" inputmode="numeric" maxlength="5" placeholder="MM/AA" readonly="" value="12/29"/>
+<span class="error" id="error-vencimiento">
+</span>
+<label for="cvv">CVV</label>
+<input aria-describedby="error-cvv" autocomplete="off" class="form-control" id="cvv" inputmode="numeric" maxlength="4" readonly="" type="text" value="***"/>
+<span class="error" id="error-cvv">
+</span>
+<label for="titular">Nombre del titular</label>
+<input aria-describedby="error-titular" autocomplete="off" class="form-control" id="titular" readonly="" value="CLIENTE DE PRUEBA"/>
+<span class="error" id="error-titular">
+</span>
+<button class="btn" type="submit">Confirmar pago simulado con tarjeta</button>
+
+</form>
+<form autocomplete="off" class="tarjeta" hidden="" id="form-billetera" novalidate="">
+<label for="proveedor">Billetera</label>
+<select class="form-select" id="proveedor" name="proveedor">
+<option value="andipay">Billetera A (prueba)</option>
+<option value="pagomovil">Billetera B (prueba)</option>
+</select>
+<label for="celular">Celular ficticio de demostración</label>
+<input aria-describedby="error-celular" autocomplete="off" class="form-control" id="celular" inputmode="numeric" maxlength="9" readonly="" value="900000000"/>
+<span class="error" id="error-celular">
+</span>
+<label for="codigo">Código ficticio de demostración</label>
+<input aria-describedby="error-codigo" autocomplete="off" class="form-control" id="codigo" inputmode="numeric" maxlength="6" readonly="" value="000000"/>
+<span class="error" id="error-codigo">
+</span>
+<button class="btn" type="submit">Confirmar pago simulado con billetera</button>
+</form>
+<p aria-live="polite" id="mensaje-pago" role="status">
+</p>
+<p>
+<a class="boton" hidden="" id="ver-comprobante">Ver comprobante</a>
+</p>
+<details class="tarjeta"><summary>Información sobre pagos de prueba</summary><p>El pago es exclusivamente académico. No hay cargos, transferencias ni conexión bancaria. La operación simulada se registra en Neon y queda sujeta a la revisión de caja conforme a las reglas del sistema.</p></details>
+</main>
+<footer class="pie">
+<div class="pie__contenido">
+<div class="pie__bloque">
+<strong>SUNARP</strong>
+<p>Superintendencia Nacional de los Registros Públicos</p>
+</div>
+<div class="pie__bloque">
+<h4>Enlaces</h4>
+<ul>
+<li>
+<a href="contacto.html">Sedes y contacto</a>
+</li>
+<li>
+<a href="tramites.html">Trámites en línea</a>
+</li>
+</ul>
+</div>
+<div class="pie__bloque">
+<h4>Atención al usuario</h4>
+<p>Lunes a viernes, 8:00 a.m. – 4:30 p.m.</p>
+</div>
+</div>
+<p class="pie__legal">© 2026 SUNARP. Sitio elaborado con fines académicos.</p>
+</footer>
+
+
+<script src="js/pago/pago.js" type="module"></script></body>
+</html>

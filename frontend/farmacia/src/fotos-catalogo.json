@@ -1,0 +1,82 @@
+{
+  "/productos/CUI01.svg": {
+    "nombre": "Dove Piel Sensible 250 ml",
+    "url": "https://media.falabella.com/tottusPE/43562351_1/public",
+    "archivo": "CUI01.jpg"
+  },
+  "/productos/CUI02.svg": {
+    "nombre": "Colgate Triple Acción 90 g",
+    "url": "https://atomoconviene.com/atomo-ecommerce/64854-large_default/crema-dental-colgate-ta-triple-prote-90-grs-.jpg",
+    "archivo": "CUI02.jpg"
+  },
+  "/productos/CUI03.svg": {
+    "nombre": "Dove Original roll-on 50 ml",
+    "url": "https://carulla.vtexassets.com/arquivos/ids/22203375/Desodorante-Roll-On-Original-X-50-ml-792732_a.jpg?v=638902746879230000",
+    "archivo": "CUI03.jpg"
+  },
+  "/productos/MED01.svg": {
+    "nombre": "Paracetamol Benavides 500 mg, 10 tabletas",
+    "url": "https://www.benavides.com.mx/media/catalog/product/cache/0c86ac9ceb8c52098005cd0103eaf5ba/2/0/20250124_1043213.jpg",
+    "archivo": "MED01.jpg"
+  },
+  "/productos/MED02.svg": {
+    "nombre": "Electrolit pediátrico 500 ml",
+    "url": "https://i5-mx.walmartimages.com/mg/gm/3pp/asr/e9cb11fe-b69a-4dc6-bd69-df6ccdeecae8.b9f7ab2f4faf9a9e8daa5971416ec521.jpeg?odnBg=ffffff&odnHeight=2000&odnWidth=2000",
+    "archivo": "MED02.jpg"
+  },
+  "/productos/MED03.svg": {
+    "nombre": "Ejemplo de medicamento sujeto a receta (foto original)",
+    "url": "",
+    "archivo": "MED03.png"
+  },
+  "/productos/VIT01.svg": {
+    "nombre": "Vitatech vitamina C, 30 comprimidos",
+    "url": "https://acdn-us.mitiendanube.com/stores/001/184/135/products/106-e38bdc2960d48a304c17522720808214-640-0.webp",
+    "archivo": "VIT01.webp"
+  },
+  "/productos/VIT02.svg": {
+    "nombre": "Centrum Base, 30 comprimidos",
+    "url": "https://pedidosfarma.vtexassets.com/arquivos/ids/204604-800-800?aspect=true&height=800&v=638485556642270000&width=800",
+    "archivo": "VIT02.jpg"
+  },
+  "/productos/BEB01.svg": {
+    "nombre": "Algabo Baby, 80 toallitas",
+    "url": "https://acdn-us.mitiendanube.com/stores/016/311/products/9-0cf3187bf01578aa5a17268688085433-640-0.webp",
+    "archivo": "BEB01.webp"
+  },
+  "/productos/BEB02.svg": {
+    "nombre": "Johnson’s Baby original 200 ml",
+    "url": "https://ardiaprod.vtexassets.com/arquivos/ids/302937/Shampoo-Original-Johnsons-Baby-200-Ml-_1.jpg?v=638550934269270000",
+    "archivo": "BEB02.jpg"
+  },
+  "/productos/AUX01.svg": {
+    "nombre": "Gasas Benavides 10 unidades",
+    "url": "https://www.benavides.com.mx/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/0/20251023_1044791.jpg",
+    "archivo": "AUX01.jpg"
+  },
+  "/productos/AUX02.svg": {
+    "nombre": "Ewe alcohol en gel 250 ml",
+    "url": "https://cdn.batitienda.com/baticloud/images/product_picture_93278cf7f8fd41df9de6f1114f219f4a_637857906422001114_0_m.jpg",
+    "archivo": "AUX02.jpg"
+  },
+  "/productos/AUX03.svg": {
+    "nombre": "Curitas Transpiel 20 unidades",
+    "url": "https://http2.mlstatic.com/D_Q_NP_2X_611329-MLA103427950931_012026-P.webp",
+    "archivo": "AUX03.webp"
+  },
+  "/productos/DER01.svg": {
+    "nombre": "Dermaglós Solar FPS 50, 50 ml",
+    "url": "https://www.farmacialeloir.com.ar/img/articulos/2023/12/dermaglos_protector_solar_fps50_emulsion_2_imagen1.jpg",
+    "archivo": "DER01.jpg"
+  },
+  "/productos/DER02.svg": {
+    "nombre": "Nivea Soft 200 ml",
+    "url": "https://www.sociofarma.cl/9925-large_default/nivea-cre-soft-x-200-ml.jpg",
+    "archivo": "DER02.jpg"
+  },
+  "/productos/DER03.svg": {
+    "nombre": "Neutrogena Hydro Boost gel 150 ml",
+    "url": "https://bemol.vtexassets.com/arquivos/ids/485288-800-800?aspect=true&height=800&v=639084828468430000&width=800",
+    "archivo": "DER03.jpg"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "conecta-peru-s16",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "instalar": "npm ci --prefix backend && npm ci --prefix frontend/sunarp && npm ci --prefix frontend/farmacia",
+    "build": "npm run build --prefix frontend/sunarp && npm run build --prefix frontend/farmacia",
+    "db:init": "npm --prefix backend run db:init --",
+    "alta": "npm --prefix backend run alta --",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend run test:integracion",
+    "db:check": "npm --prefix backend run db:check",
+    "dev": "npm run build && npm --prefix backend run dev"
+  }
+}
