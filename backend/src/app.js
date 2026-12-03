@@ -3,6 +3,7 @@ import servicios from './routes/servicios.js';import solicitudes from './routes/
 const root=fileURLToPath(new URL('../../',import.meta.url));const app=express();app.disable('x-powered-by');
 // La API conserva sus permisos y cookies. Vercel usa rutas /api del mismo origen.
 import {protegerApi} from './middlewares/origen.js';
+import {panelTecnico} from './public/panel-tecnico.js';
 app.use((req,res,next)=>{res.set('X-Content-Type-Options','nosniff');res.set('Referrer-Policy','same-origin');res.set('X-Frame-Options','DENY');next();});
 app.use(protegerApi);app.use(express.json({limit:'64kb'}));
 app.get('/api/salud',(_r,res)=>res.json({ok:true,servicio:'Conecta Perú'}));app.get('/api/sunarp/salud',(_r,res)=>res.json({ok:true,servicio:'SUNARP'}));
@@ -12,7 +13,7 @@ app.use('/api',(_r,res)=>res.status(404).json({error:'Ruta inexistente.'}));
 // En Render, API_ONLY=true evita publicar el frontend. En local se conserva el modo integrado.
 app.use((req,res,next)=>{
   if(process.env.API_ONLY!=='true')return next();
-  if(req.method==='GET' && req.path==='/')return res.json({ok:true,servicio:'Conecta Perú API REST',salud:'/api/salud'});
+  if(req.method==='GET' && req.path==='/')return panelTecnico(req,res,next);
   return res.status(404).json({error:'Ruta inexistente en el servidor API.'});
 });
 app.use(async(req,res,next)=>{const entity=/^\/(sunarp|sistema)(?:\/|$)/.test(req.path)?'sunarp':/^\/farmacia(?:\/|$)/.test(req.path)?'farmacia':null;const page= !path.extname(req.path)||req.path.endsWith('.html');if(!entity||!page||!req.headers.cookie?.includes('conecta_sid='))return next();try{const u=await sesion(req);if(!u.accesos[entity])return res.status(403).send('Tu cuenta no tiene acceso a esta entidad. <a href="/">Volver al portal</a>');next()}catch(e){if(e.status===401)return next();next(e)}});

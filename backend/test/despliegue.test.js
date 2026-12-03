@@ -16,7 +16,7 @@ test('HTTP API_ONLY: health, origen permitido y bloqueo de escrituras externas',
   const server=app.listen(0,'127.0.0.1'); await new Promise(r=>server.once('listening',r));
   const base='http://127.0.0.1:'+server.address().port;
   try {
-    assert.equal((await (await fetch(base+'/')).json()).servicio,'Conecta Perú API REST');
+    const home=await fetch(base+'/');assert.equal(home.status,200);assert.match(home.headers.get('content-type'),/text\/html/);assert.match(await home.text(),/Conecta Perú API/);
     assert.equal((await fetch(base+'/api/salud')).status,200);
     assert.equal((await fetch(base+'/farmacia/')).status,404);
     const post=(origin,site='same-origin',type='application/json')=>fetch(base+'/api/global/logout',{method:'POST',headers:{Origin:origin,'Sec-Fetch-Site':site,'Content-Type':type},body:'{}'});
