@@ -1,8 +1,9 @@
 services:
   - type: web
-    name: conecta-peru-s16
+    name: CONECTA_PERU
     runtime: node
-    buildCommand: npm run instalar && npm run build
+    rootDir: backend
+    buildCommand: npm ci --omit=dev
     startCommand: npm start
     healthCheckPath: /api/salud
     envVars:
@@ -10,9 +11,19 @@ services:
         sync: false
       - key: PUBLIC_ORIGIN
         sync: false
+      - key: PUBLIC_ORIGINS
+        sync: false
       - key: NODE_ENV
         value: production
+      - key: NODE_VERSION
+        value: '22'
       - key: DB_SSL
         value: 'true'
+      - key: API_ONLY
+        value: 'true'
       - key: PAGOS_SIMULADOS
-        value: 'false'
+        sync: false
+      - key: SIMULADOR_PAGOS
+        sync: false
+      - key: PAGOS_MODO
+        value: pruebas

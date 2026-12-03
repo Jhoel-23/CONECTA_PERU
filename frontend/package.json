@@ -1,0 +1,9 @@
+{
+  "name": "conecta-peru-frontend",
+  "version": "2.1.0",
+  "private": true,
+  "scripts": {
+    "instalar": "npm ci --include=dev --prefix sunarp && npm ci --include=dev --prefix farmacia",
+    "build": "npm --prefix sunarp run build && npm --prefix farmacia run build && node build-vercel.mjs"
+  }
+}
