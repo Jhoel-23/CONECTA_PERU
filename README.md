@@ -203,6 +203,6 @@ La base de datos está alojada en Neon. Cambiar de computadora, clonar el reposi
 
 ---
 
-**Conecta Perú — Sistemas de Información Gerencial | Proyecto académico S16.**
+**Conecta Perú — Sistemas de Información Gerencial | Proyecto académico S16.** 
 
 
